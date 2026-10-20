@@ -37,9 +37,6 @@ See the colour chart image above.
 [*] [b]Other damage over time[/b]: light green
 [/list]
 
-[h2]Installation[/h2]
-Subscribe, and you are done. For a manual install, copy the mod folder into [code]The Witcher 3\Mods[/code].
-
 [h2]Good to know[/h2]
 [list]
 [*] Made for The Witcher 3 Remastered (PC, patch 5.01).
