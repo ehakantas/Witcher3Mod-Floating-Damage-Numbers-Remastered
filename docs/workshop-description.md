@@ -16,7 +16,6 @@ See how much damage you deal. Every hit Geralt lands on an enemy pops up as a nu
 [*] Only [b]your[/b] damage is shown. Damage Geralt takes never gets a number.
 [*] Different colours for sword hits, critical hits, each Sign, bombs, crossbow, and damage over time (poison, bleeding, burning).
 [*] Critical hits are [b]bigger[/b], so they stand out.
-[*] Damage over time is added up and shown about once a second, so the screen does not fill with tiny numbers.
 [*] Works with no setup. No settings menu, no key bindings.
 [/list]
 
