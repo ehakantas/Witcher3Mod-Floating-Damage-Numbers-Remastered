@@ -1,0 +1,11 @@
+# REDkit build output and local files; sources only
+cooked/
+cookeddlc/
+packed/
+logs/
+publish/
+workspace/dlc/
+workspace/levels/
+*.db
+*.db.bak
+*.w3edit
